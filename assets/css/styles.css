@@ -346,3 +346,32 @@ main,header,footer,.hero,.page-hero,.feature-band,.cta-section{width:100%;max-wi
  .section-pad>.container,.quote-section>.container,.cta-section>.container,
  .info-strip>.container{width:calc(100% - 120px)}
 }
+
+
+/* Contact panel: strong typography and readable contrast */
+.contact-card{
+ color:#10243b!important;
+ background:linear-gradient(145deg,#fffdf8 0%,#f4efe3 100%)!important;
+ border:1px solid rgba(198,155,77,.42);
+ box-shadow:0 22px 55px rgba(11,27,48,.14),inset 0 1px rgba(255,255,255,.9);
+}
+.contact-card>.eyebrow.light{
+ color:#9a7130!important;font-weight:900;letter-spacing:.2em;
+}
+.contact-card h2{
+ color:#10243b!important;font-family:'Syne',sans-serif!important;
+ font-size:clamp(34px,3vw,46px)!important;font-weight:800!important;
+ line-height:1.04;letter-spacing:-.055em;margin-bottom:28px;
+}
+.contact-card .contact-row{border-top:1px solid rgba(16,36,59,.14);padding:20px 0}
+.contact-card .contact-row small{
+ color:#98702f!important;font-family:'Space Grotesk',sans-serif;
+ font-size:11px;font-weight:800;letter-spacing:.16em;
+}
+.contact-card .contact-row a,.contact-card .contact-row p{
+ color:#24364b!important;font-family:'Space Grotesk',sans-serif;
+ font-size:15px;font-weight:700;line-height:1.6;
+}
+.contact-card .btn-gold{
+ color:#10243b!important;font-weight:900;
+}
