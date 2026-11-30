@@ -329,3 +329,20 @@ main,header,footer,.hero,.page-hero,.feature-band,.cta-section{width:100%;max-wi
 @media (min-width:1600px){
  .container,.site-header .container,.site-footer .container{width:min(1780px,calc(100% - 140px))}
 }
+
+
+/* Desktop full-viewport layout only — tablet/mobile breakpoints are unchanged. */
+@media (min-width:1001px){
+ html,body{width:100%;max-width:100%;overflow-x:hidden}
+ .container,.site-header .container,.site-footer .container{
+   width:calc(100% - 80px);max-width:none;margin-left:auto;margin-right:auto;
+ }
+ .hero{width:100%;max-width:none}
+ .section-pad>.container,.quote-section>.container,.cta-section>.container,
+ .info-strip>.container{width:calc(100% - 80px);max-width:none}
+}
+@media (min-width:1500px){
+ .container,.site-header .container,.site-footer .container,
+ .section-pad>.container,.quote-section>.container,.cta-section>.container,
+ .info-strip>.container{width:calc(100% - 120px)}
+}
