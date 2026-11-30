@@ -19,7 +19,7 @@ A premium, responsive real estate agency website for Tovic Gold International En
 ## Cloudflare Pages deployment
 1. Open Cloudflare Dashboard → Workers & Pages.
 2. Create application → Pages → Connect to Git.
-3. Select trademearchcodes/Tovic-Gold-International-Enterprise.
+3. Select trademonarchcodes/Tovic-Gold-International-Enterprise.
 4. Production branch: main.
 5. Leave build command blank.
 6. Set build output directory to / (root).
