@@ -1,39 +1,30 @@
-# Tovic Gold International Enterprise
+# Longview Assets And Property Solutions Ltd
 
-A premium, responsive real estate agency website for Tovic Gold International Enterprise, Lagos, Nigeria.
+Premium, responsive real estate and property enquiry website.
 
-## Website pages
+## Pages
 - Home — index.html
 - About Us — about.html
-- Properties — properties.html
-- Property Details / Enquiry — property.html
-- Services — services.html
+- Property interests — properties.html
+- Property enquiry — property.html
+- Services / enquiry topics — services.html
 - Contact — contact.html
 
-## Technology
-- Semantic HTML5, CSS3 and vanilla JavaScript
-- Responsive mobile, tablet and desktop layouts
-- WhatsApp click-to-chat and click-to-call links
-- Google Maps integration and client-side property interest filters
+## Business information supplied
+- Business name: Longview Assets And Property Solutions Ltd
+- Industry: Real Estate / Property Solutions
+- Phone / WhatsApp: +234 815 775 2755
+- Location: Igwuruta, Port Harcourt, Rivers State, Nigeria
+- Exact office address: Not verified
+- Official website, logo, email and social pages: Not verified
 
-## Cloudflare Pages deployment
-1. Open Cloudflare Dashboard → Workers & Pages.
-2. Create application → Pages → Connect to Git.
-3. Select trademonarchcodes/Tovic-Gold-International-Enterprise.
-4. Production branch: main.
-5. Leave build command blank.
-6. Set build output directory to / (root).
-7. Deploy.
+## Public reference supplied
+https://www.linkedin.com/posts/bariagaradadavids_realestatenigeria-propertyinvestment-landinvestment-activity-7444247096200679424--Fvf
 
-## Client content to confirm before launch
-Official logo, company history, approved description, exact services, actual property listings/photos/prices/availability, official email and social links, business address and hours.
+The supplied description of this LinkedIn post discusses land investment, land appreciation, infrastructure development and emerging property opportunities around Igwuruta. Current listings, completed projects, exact services, company history, office address, email and testimonials have not been verified. Property photographs are illustrative only.
 
-The TG monogram is temporary text branding. Property photographs are illustrative stock images, not actual listings. No prices, testimonials, company history or unconfirmed claims have been invented. Proposed service descriptions require client approval.
-
-## Contact information supplied
-Contact: Adedayo
-Phone / WhatsApp: +234 806 000 2990
-Address: 8 Delo Dosumu Street, Abule Ijesha, Ikeja, Lagos 101245, Nigeria.
+## Deployment
+Cloudflare Pages: connect this repository, use branch main, leave build command blank, and use `/` as the build output directory.
 
 ---
 Designed & Developed by [DEVLYON](https://devlyon.pages.dev/).
