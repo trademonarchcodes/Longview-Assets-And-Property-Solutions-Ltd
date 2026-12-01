@@ -387,3 +387,12 @@ main,header,footer,.hero,.page-hero,.feature-band,.cta-section{width:100%;max-wi
 .brand-logo{display:block;width:190px;height:76px;object-fit:contain;object-position:left center;flex:0 0 auto}
 .brand-footer .brand-logo{width:210px;height:88px}
 @media(max-width:700px){.brand-logo{width:145px;height:62px}.brand-footer .brand-logo{width:180px;height:76px}}
+
+/* Longview temporary text identity */
+.brand{gap:0;min-width:0}
+.brand-copy{display:grid;line-height:1.08;gap:5px}
+.brand-copy strong{font-family:"Syne","Space Grotesk",sans-serif;font-size:clamp(19px,2vw,25px);font-weight:800;letter-spacing:.07em;color:var(--navy)}
+.brand-copy small{font-family:"Space Grotesk",sans-serif;font-size:clamp(7px,.75vw,9px);font-weight:700;letter-spacing:.12em;color:#8a7047;margin-top:0;white-space:normal}
+.brand-footer .brand-copy strong{color:#fff}
+.brand-footer .brand-copy small{color:var(--gold2)}
+@media(max-width:700px){.brand-copy strong{font-size:19px}.brand-copy small{font-size:7px;max-width:205px}}
